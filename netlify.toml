@@ -2,8 +2,34 @@
   command = "npm run build"
   publish = "dist"
 
-# SPA: send all routes to index.html so React Router works (e.g. /booking direct loads)
+# The build creates one static document for each public route. Keep direct
+# navigation on those documents so crawlers receive route-specific HTML.
+[[redirects]]
+  from = "/flight-instruction-n57"
+  to = "/flight-instruction-n57/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/about"
+  to = "/about/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/contact"
+  to = "/contact/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/booking"
+  to = "/booking/index.html"
+  status = 200
+  force = true
+
+# Unknown paths should return a real 404 instead of duplicate home content.
 [[redirects]]
   from = "/*"
-  to = "/index.html"
-  status = 200
+  to = "/404.html"
+  status = 404

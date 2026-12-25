@@ -1,43 +1,51 @@
 import { Link } from "react-router-dom";
 
+import { isPilotDashboardEnabled } from "../lib/features";
+
 export function Hero() {
   return (
     <section className="hero" aria-labelledby="hero-heading">
       <div className="container hero__inner">
         <div className="hero__content">
-          <p className="hero__eyebrow">Certified flight instruction</p>
+          <p className="hero__eyebrow">
+            FAA-certified flight instruction near N57
+          </p>
           <h1 id="hero-heading" className="hero__title">
-            Train with clarity. Fly with confidence.
+            Flight instruction near New Garden Flying Field (N57)
           </h1>
           <p className="hero__lede">
-            Private, instrument, and recurrent training tailored to your goals — from first solos to
-            checkride-ready proficiency. Calm coaching, exacting standards, and respect for your time.
+            Calm, structured training near Toughkenamon and Kennett Square for
+            pilots working toward private, instrument, recurrent, or
+            checkride-ready proficiency. Exacting standards, practical
+            coaching, and respect for your time.
           </p>
           <div className="hero__actions">
-            <Link to="/booking" className="btn btn--primary">
-              Schedule instruction
-            </Link>
-            <Link to="/about" className="btn btn--ghost">
-              Meet your instructor
-            </Link>
+            {isPilotDashboardEnabled ? (
+              <>
+                <Link to="/signup" className="btn btn--primary">
+                  Build my pilot plan
+                </Link>
+                <Link to="/booking" className="btn btn--ghost">
+                  Schedule instruction
+                </Link>
+              </>
+            ) : (
+              <Link to="/booking" className="btn btn--primary">
+                Schedule instruction
+              </Link>
+            )}
           </div>
         </div>
-        <div className="hero__panel" aria-hidden="true">
-          <div className="hero__panel-inner">
-            <span className="hero__stat">
-              <strong>Safety-first</strong>
-              <span>Risk-managed every lesson</span>
-            </span>
-            <span className="hero__stat">
-              <strong>Structured syllabus</strong>
-              <span>Know what comes next</span>
-            </span>
-            <span className="hero__stat">
-              <strong>Flexible booking</strong>
-              <span>Reserve online in minutes</span>
-            </span>
-          </div>
-        </div>
+        <figure className="hero__photo">
+          <img
+            src="/instructor-portrait.jpeg"
+            alt="Flogaus Aviation flight instructor at New Garden Flying Field (N57)"
+            width={917}
+            height={1024}
+            loading="eager"
+            decoding="async"
+          />
+        </figure>
       </div>
     </section>
   );

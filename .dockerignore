@@ -1,0 +1,9 @@
+node_modules
+dist
+.git
+.env
+.env.*
+backend/db.sqlite3
+backend/staticfiles
+__pycache__
+*.py[cod]

@@ -1,0 +1,1165 @@
+{
+  "version": "2026.09.03",
+  "sourceSnapshot": "2026-09-03",
+  "sourceNotice": "Planning material only. Current eCFR, FAA ACS, POH/AFM, operating limitations, local procedures, and instructor judgment control.",
+  "tracks": [
+    {
+      "id": "private-asel",
+      "title": "Private Pilot ASEL",
+      "certificate": "Private Pilot",
+      "category": "Airplane",
+      "class": "Single-Engine Land",
+      "regulation": "14 CFR § 61.109(a)",
+      "sourcePath": "cfi-pilot-curriculum/03-private/01-flight-syllabus.md",
+      "description": "A proficiency-based Part 61 path from aircraft orientation through private-pilot practical-test readiness.",
+      "phases": [
+        {
+          "id": "private-1",
+          "name": "Orientation and basic control",
+          "description": "Aircraft, airport, checklist, control, and workload fundamentals.",
+          "gate": "The learner can safely control the aircraft with CFI assistance and use the checklist."
+        },
+        {
+          "id": "private-2",
+          "name": "Pattern and emergency fundamentals",
+          "description": "Takeoffs, landings, go-arounds, energy management, and emergency response.",
+          "gate": "The learner can maintain positive control, manage energy, and respond to simulated emergencies."
+        },
+        {
+          "id": "private-3",
+          "name": "Pre-solo",
+          "description": "Pre-solo knowledge, performance, records, and authorization readiness.",
+          "gate": "The CFI is satisfied with the pre-solo knowledge, performance, endorsements, and local-airport readiness."
+        },
+        {
+          "id": "private-4",
+          "name": "Solo consolidation",
+          "description": "Conservative local decision making and repeatable pattern operations.",
+          "gate": "The learner can make conservative local decisions and return safely without coaching."
+        },
+        {
+          "id": "private-5",
+          "name": "Cross-country",
+          "description": "Planning, navigation, communications, diversion, fuel, weather, and unfamiliar airports.",
+          "gate": "The learner can plan, navigate, communicate, divert, and manage fuel and weather."
+        },
+        {
+          "id": "private-6",
+          "name": "Night and instrument",
+          "description": "Night operations, instrument reference, workload, and conservative cancellation decisions.",
+          "gate": "The learner can conduct the required night and instrument-reference training safely."
+        },
+        {
+          "id": "private-7",
+          "name": "Practical-test preparation",
+          "description": "ACS performance, oral preparation, records audit, and recommendation readiness.",
+          "gate": "The learner meets the ACS, has complete experience records, and can explain decisions."
+        }
+      ],
+      "requirements": [
+        {
+          "id": "private-total-flight-time",
+          "label": "Total flight time",
+          "required": 40,
+          "unit": "hours",
+          "field": "total_hours",
+          "kind": "hours",
+          "basis": "14 CFR § 61.109(a)",
+          "source": "cfi-pilot-curriculum/05-instructor-tools/01-progress-and-hour-audit.md"
+        },
+        {
+          "id": "private-instructor-flight-time",
+          "label": "Flight training from an authorized instructor",
+          "required": 20,
+          "unit": "hours",
+          "field": "dual_hours",
+          "kind": "hours",
+          "basis": "14 CFR § 61.109(a)",
+          "source": "cfi-pilot-curriculum/05-instructor-tools/01-progress-and-hour-audit.md"
+        },
+        {
+          "id": "private-solo-flight-training",
+          "label": "Solo flight training",
+          "required": 10,
+          "unit": "hours",
+          "field": "solo_hours",
+          "kind": "hours",
+          "basis": "14 CFR § 61.109(a)",
+          "source": "cfi-pilot-curriculum/05-instructor-tools/01-progress-and-hour-audit.md"
+        },
+        {
+          "id": "private-cross-country-training",
+          "label": "Cross-country flight training",
+          "required": 3,
+          "unit": "hours",
+          "field": "cross_country_hours",
+          "kind": "hours",
+          "basis": "14 CFR § 61.109(a)(1)",
+          "source": "cfi-pilot-curriculum/05-instructor-tools/01-progress-and-hour-audit.md"
+        },
+        {
+          "id": "private-night-training",
+          "label": "Night flight training",
+          "required": 3,
+          "unit": "hours",
+          "field": "night_hours",
+          "kind": "hours",
+          "basis": "14 CFR § 61.109(a)(2)",
+          "source": "cfi-pilot-curriculum/05-instructor-tools/01-progress-and-hour-audit.md"
+        },
+        {
+          "id": "private-night-cross-country",
+          "label": "Night cross-country over 100 NM",
+          "required": 1,
+          "unit": "qualifying flight",
+          "field": "night_cross_country_count",
+          "kind": "count",
+          "basis": "14 CFR § 61.109(a)(2)",
+          "source": "cfi-pilot-curriculum/05-instructor-tools/01-progress-and-hour-audit.md"
+        },
+        {
+          "id": "private-night-full-stop-landings",
+          "label": "Night full-stop takeoffs and landings",
+          "required": 10,
+          "unit": "landings",
+          "field": "night_full_stop_landings",
+          "kind": "count",
+          "basis": "14 CFR § 61.109(a)(2)",
+          "source": "cfi-pilot-curriculum/05-instructor-tools/01-progress-and-hour-audit.md"
+        },
+        {
+          "id": "private-instrument-training",
+          "label": "Instrument training in a single-engine airplane",
+          "required": 3,
+          "unit": "hours",
+          "field": "instrument_hours",
+          "kind": "hours",
+          "basis": "14 CFR § 61.109(a)(3)",
+          "source": "cfi-pilot-curriculum/05-instructor-tools/01-progress-and-hour-audit.md"
+        },
+        {
+          "id": "private-test-preparation",
+          "label": "Practical-test preparation in the preceding two calendar months",
+          "required": 3,
+          "unit": "hours",
+          "field": "test_prep_hours",
+          "kind": "hours",
+          "basis": "14 CFR § 61.109(a)(4)",
+          "source": "cfi-pilot-curriculum/05-instructor-tools/01-progress-and-hour-audit.md"
+        },
+        {
+          "id": "private-solo-cross-country",
+          "label": "Solo cross-country time",
+          "required": 5,
+          "unit": "hours",
+          "field": "solo_cross_country_hours",
+          "kind": "hours",
+          "basis": "14 CFR § 61.109(a)(5)",
+          "source": "cfi-pilot-curriculum/05-instructor-tools/01-progress-and-hour-audit.md"
+        },
+        {
+          "id": "private-long-solo-cross-country",
+          "label": "150 NM solo cross-country with three points",
+          "required": 1,
+          "unit": "qualifying flight",
+          "field": "long_solo_cross_country_count",
+          "kind": "count",
+          "basis": "14 CFR § 61.109(a)(5)(ii)",
+          "source": "cfi-pilot-curriculum/05-instructor-tools/01-progress-and-hour-audit.md"
+        },
+        {
+          "id": "private-towered-landings",
+          "label": "Towered-airport full-stop takeoffs and landings",
+          "required": 3,
+          "unit": "landings",
+          "field": "towered_full_stop_landings",
+          "kind": "count",
+          "basis": "14 CFR § 61.109(a)(5)(iii)",
+          "source": "cfi-pilot-curriculum/05-instructor-tools/01-progress-and-hour-audit.md"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "P-01",
+          "type": "flight",
+          "phase": "private-1",
+          "title": "Intake flight and aircraft orientation",
+          "targetHours": 1.2,
+          "objective": "Establish a risk baseline while practicing positive exchange of controls, preflight inspection, taxi, basic control, trim, and workload management.",
+          "prerequisites": [],
+          "acs": ["PA.I", "PA.II", "PA.XII"],
+          "requirements": [],
+          "riskControls": ["Positive exchange of controls", "Checklist discipline", "Local weather and airport review"],
+          "completionStandard": "The learner can safely control the aircraft with CFI assistance and describe the next training objective.",
+          "sources": ["cfi-pilot-curriculum/03-private/01-flight-syllabus.md", "cfi-pilot-curriculum/00-curriculum-governance.md"]
+        },
+        {
+          "id": "P-02",
+          "type": "flight",
+          "phase": "private-1",
+          "title": "Attitude, power, and airport orientation",
+          "targetHours": 1.3,
+          "objective": "Use attitude-power relationships, coordinated turns, slow-flight introduction, airport orientation, and basic radio procedures.",
+          "prerequisites": ["P-01"],
+          "acs": ["PA.III", "PA.IV", "PA.VII"],
+          "requirements": [],
+          "riskControls": ["Outside scan", "Workload pacing", "Positive control transfer"],
+          "completionStandard": "The learner maintains basic control, uses trim, and recognizes when workload should be reduced.",
+          "sources": ["cfi-pilot-curriculum/03-private/01-flight-syllabus.md"]
+        },
+        {
+          "id": "P-03",
+          "type": "flight",
+          "phase": "private-2",
+          "title": "Normal takeoffs and landings",
+          "targetHours": 1.4,
+          "objective": "Practice normal takeoffs and landings, go-arounds, crosswind principles, pattern entry, spacing, and runway selection.",
+          "prerequisites": ["P-02"],
+          "acs": ["PA.III", "PA.IV"],
+          "requirements": [],
+          "riskControls": ["Stabilized approach criteria", "Go-around trigger", "Traffic scan"],
+          "completionStandard": "The learner manages a safe pattern and initiates a go-around when the approach is unstable.",
+          "sources": ["cfi-pilot-curriculum/03-private/01-flight-syllabus.md", "cfi-pilot-curriculum/03-private/03-stage-checks.md"]
+        },
+        {
+          "id": "P-04",
+          "type": "flight",
+          "phase": "private-2",
+          "title": "Short-field, soft-field, and airport operations",
+          "targetHours": 1.4,
+          "objective": "Apply short-field and soft-field concepts, runway-incursion avoidance, towered and nontowered procedures, wake turbulence, and passenger briefings.",
+          "prerequisites": ["P-03"],
+          "acs": ["PA.II", "PA.III", "PA.IV", "PA.XII"],
+          "requirements": [],
+          "riskControls": ["Runway verification", "Surface and wind review", "Abort criteria"],
+          "completionStandard": "The learner chooses an appropriate takeoff or landing technique and communicates the plan clearly.",
+          "sources": ["cfi-pilot-curriculum/03-private/01-flight-syllabus.md"]
+        },
+        {
+          "id": "P-05",
+          "type": "flight",
+          "phase": "private-2",
+          "title": "Slow flight, stalls, and emergencies",
+          "targetHours": 1.5,
+          "objective": "Practice slow flight, power-off and power-on stalls, spin awareness, emergency descent, simulated engine failure, and forced-landing planning.",
+          "prerequisites": ["P-04"],
+          "acs": ["PA.VII", "PA.IX"],
+          "requirements": [],
+          "riskControls": ["Safe altitude and area", "Approved simulations only", "Immediate control priorities"],
+          "completionStandard": "The learner maintains control, recognizes an unsafe trend, and responds to a simulated emergency using approved procedures.",
+          "sources": ["cfi-pilot-curriculum/03-private/01-flight-syllabus.md", "cfi-pilot-curriculum/02-ground-training/03-lesson-plan-cards.md"]
+        },
+        {
+          "id": "P-06",
+          "type": "flight",
+          "phase": "private-3",
+          "title": "Pre-solo consolidation",
+          "targetHours": 1.5,
+          "objective": "Consolidate takeoffs, landings, ground reference, emergency flows, radio, taxi, and local weather decisions before the pre-solo gate.",
+          "prerequisites": ["P-05"],
+          "acs": ["PA.II", "PA.III", "PA.IV", "PA.VII", "PA.IX"],
+          "requirements": [],
+          "riskControls": ["Pre-solo knowledge review", "Local airport limits", "Conservative weather minimums"],
+          "completionStandard": "The learner meets the CFI's pre-solo knowledge and performance standard without continuous coaching.",
+          "sources": ["cfi-pilot-curriculum/03-private/01-flight-syllabus.md", "cfi-pilot-curriculum/03-private/03-stage-checks.md"]
+        },
+        {
+          "id": "P-07",
+          "type": "flight",
+          "phase": "private-3",
+          "title": "Pre-solo evaluation and supervised solo",
+          "targetHours": 1.0,
+          "objective": "Review records, endorsements, local limits, and observed performance before a supervised solo when the CFI is satisfied.",
+          "prerequisites": ["P-06"],
+          "acs": ["PA.II", "PA.III", "PA.IV", "PA.IX"],
+          "requirements": [],
+          "riskControls": ["Independent CFI authorization decision", "Current aircraft and airport conditions", "Clear stop criteria"],
+          "completionStandard": "The CFI documents the authorization decision; hours alone do not authorize solo.",
+          "sources": ["cfi-pilot-curriculum/03-private/01-flight-syllabus.md", "cfi-pilot-curriculum/01-regulatory-map.md"]
+        },
+        {
+          "id": "P-08",
+          "type": "flight",
+          "phase": "private-4",
+          "title": "Solo local consolidation",
+          "targetHours": 1.2,
+          "objective": "Practice local pattern operations, crosswind decisions, go-arounds, and postflight reporting within endorsement limits.",
+          "prerequisites": ["P-07"],
+          "acs": ["PA.III", "PA.IV"],
+          "requirements": ["private-solo-flight-training"],
+          "riskControls": ["Endorsement limits", "Return trigger", "Discrepancy reporting"],
+          "completionStandard": "The learner makes conservative local decisions and records the flight accurately.",
+          "sources": ["cfi-pilot-curriculum/03-private/01-flight-syllabus.md"]
+        },
+        {
+          "id": "P-09",
+          "type": "ground",
+          "phase": "private-5",
+          "title": "Cross-country planning briefing",
+          "targetHours": 1.0,
+          "objective": "Build a nav log with headings, groundspeed, fuel, checkpoints, alternates, weather, airspace, and reserves.",
+          "prerequisites": ["P-08"],
+          "acs": ["PA.I", "PA.VI"],
+          "requirements": [],
+          "riskControls": ["Current charts and NOTAMs", "Fuel reserve", "Diversion trigger"],
+          "completionStandard": "The learner can plan a complete route and explain when to continue, divert, return, or cancel.",
+          "sources": ["cfi-pilot-curriculum/03-private/01-flight-syllabus.md", "cfi-pilot-curriculum/02-ground-training/03-lesson-plan-cards.md"]
+        },
+        {
+          "id": "P-10",
+          "type": "flight",
+          "phase": "private-5",
+          "title": "Day cross-country with diversion",
+          "targetHours": 2.5,
+          "objective": "Conduct a supervised day cross-country with pilotage, dead reckoning, communications, airport operations, and a diversion decision.",
+          "prerequisites": ["P-09"],
+          "acs": ["PA.I", "PA.II", "PA.VI", "PA.IX"],
+          "requirements": ["private-cross-country-training"],
+          "riskControls": ["Weather reassessment", "Alternate airport", "Fuel and workload monitoring"],
+          "completionStandard": "The learner maintains situational awareness and diverts or returns before options become limited.",
+          "sources": ["cfi-pilot-curriculum/03-private/01-flight-syllabus.md"]
+        },
+        {
+          "id": "P-11",
+          "type": "flight",
+          "phase": "private-4",
+          "title": "Solo local consolidation after cross-country",
+          "targetHours": 1.5,
+          "objective": "Reinforce local solo operations after reviewing actual performance, conditions, and return triggers.",
+          "prerequisites": ["P-10"],
+          "acs": ["PA.III", "PA.IV", "PA.XII"],
+          "requirements": ["private-solo-flight-training"],
+          "riskControls": ["CFI review", "Weather and wind limits", "Planned return trigger"],
+          "completionStandard": "The learner completes the mission within authorization limits and compares planned and actual results.",
+          "sources": ["cfi-pilot-curriculum/03-private/01-flight-syllabus.md"]
+        },
+        {
+          "id": "P-12",
+          "type": "flight",
+          "phase": "private-5",
+          "title": "Solo cross-country with alternate",
+          "targetHours": 2.2,
+          "objective": "Conduct a solo cross-country with checkpoints, alternate planning, diversion criteria, and conservative weather limits.",
+          "prerequisites": ["P-10", "P-11"],
+          "acs": ["PA.I", "PA.VI", "PA.IX"],
+          "requirements": ["private-solo-cross-country"],
+          "riskControls": ["Solo cross-country endorsement", "Weather trigger", "Fuel reserve"],
+          "completionStandard": "The learner navigates, communicates, and changes the plan early when conditions require it.",
+          "sources": ["cfi-pilot-curriculum/03-private/01-flight-syllabus.md"]
+        },
+        {
+          "id": "P-13",
+          "type": "flight",
+          "phase": "private-5",
+          "title": "Unfamiliar-airport cross-country",
+          "targetHours": 2.5,
+          "objective": "Integrate unfamiliar airports, airspace transitions, towered and nontowered procedures, runway changes, and diversion.",
+          "prerequisites": ["P-12"],
+          "acs": ["PA.I", "PA.II", "PA.III", "PA.VI", "PA.IX"],
+          "requirements": ["private-cross-country-training"],
+          "riskControls": ["Airport source review", "Airspace briefing", "Emergency landing-area decision"],
+          "completionStandard": "The learner remains ahead of the aircraft through changed runway, communication, or weather conditions.",
+          "sources": ["cfi-pilot-curriculum/03-private/01-flight-syllabus.md"]
+        },
+        {
+          "id": "P-14",
+          "type": "flight",
+          "phase": "private-6",
+          "title": "Night familiarization",
+          "targetHours": 2.5,
+          "objective": "Practice night taxi, lighting, visual illusions, night pattern work, navigation, and conservative cancellation decisions.",
+          "prerequisites": ["P-13"],
+          "acs": ["PA.XI", "PA.I"],
+          "requirements": ["private-night-training"],
+          "riskControls": ["Dark adaptation", "Lighting and flashlight check", "Night weather and fuel margins"],
+          "completionStandard": "The learner identifies night-specific hazards and chooses a safe return, divert, or discontinue trigger.",
+          "sources": ["cfi-pilot-curriculum/03-private/01-flight-syllabus.md", "cfi-pilot-curriculum/02-ground-training/03-lesson-plan-cards.md"]
+        },
+        {
+          "id": "P-15",
+          "type": "flight",
+          "phase": "private-6",
+          "title": "Integrated night cross-country",
+          "targetHours": 3.0,
+          "objective": "Plan a qualifying night cross-country with full-stop landings when the exact regulation, weather, aircraft, and workload conditions support it.",
+          "prerequisites": ["P-14"],
+          "acs": ["PA.I", "PA.II", "PA.III", "PA.VI", "PA.XI"],
+          "requirements": ["private-night-training", "private-night-cross-country", "private-night-full-stop-landings"],
+          "riskControls": ["Exact night period verification", "Full-stop landing count", "Fatigue and weather stop criteria"],
+          "completionStandard": "The learner records actual night, distance, route, and landing facts; planned credit is never assumed.",
+          "sources": ["cfi-pilot-curriculum/03-private/01-flight-syllabus.md", "cfi-pilot-curriculum/03-private/02-compliance-and-overlap-matrix.md"]
+        },
+        {
+          "id": "P-16",
+          "type": "flight",
+          "phase": "private-6",
+          "title": "Instrument-reference block",
+          "targetHours": 3.0,
+          "objective": "Practice basic instrument maneuvers, unusual-attitude recovery, navigation systems, communications, and safe workload limits.",
+          "prerequisites": ["P-13"],
+          "acs": ["PA.VIII", "PA.X"],
+          "requirements": ["private-instrument-training"],
+          "riskControls": ["Positive exchange of controls", "Safe view-limiting-device use", "Immediate outside-reference transition"],
+          "completionStandard": "The learner maintains control by reference to instruments and terminates the exercise when safety or awareness degrades.",
+          "sources": ["cfi-pilot-curriculum/03-private/01-flight-syllabus.md", "cfi-pilot-curriculum/02-ground-training/03-lesson-plan-cards.md"]
+        },
+        {
+          "id": "P-17",
+          "type": "flight",
+          "phase": "private-5",
+          "title": "Required long solo cross-country",
+          "targetHours": 3.5,
+          "objective": "Plan the 150 NM solo cross-country with three points, a segment over 50 NM, an alternate, and conservative weather triggers.",
+          "prerequisites": ["P-12", "P-13"],
+          "acs": ["PA.I", "PA.VI", "PA.IX"],
+          "requirements": ["private-solo-cross-country", "private-long-solo-cross-country"],
+          "riskControls": ["Route and distance verification", "Alternate plan", "Return or cancel trigger"],
+          "completionStandard": "The learner records the actual route, landing points, distance, role, and conditions needed to audit the flight.",
+          "sources": ["cfi-pilot-curriculum/03-private/01-flight-syllabus.md", "cfi-pilot-curriculum/03-private/02-compliance-and-overlap-matrix.md"]
+        },
+        {
+          "id": "P-18",
+          "type": "flight",
+          "phase": "private-5",
+          "title": "Solo cross-country consolidation",
+          "targetHours": 2.5,
+          "objective": "Build solo cross-country experience with a different route, diversion, fuel decision, and towered-airport operation when conditions allow.",
+          "prerequisites": ["P-17"],
+          "acs": ["PA.I", "PA.III", "PA.VI"],
+          "requirements": ["private-solo-cross-country", "private-towered-landings"],
+          "riskControls": ["Current endorsement", "Tower status verification", "Fuel and traffic review"],
+          "completionStandard": "The learner uses the planning process and records actual facts rather than planned categories.",
+          "sources": ["cfi-pilot-curriculum/03-private/01-flight-syllabus.md"]
+        },
+        {
+          "id": "P-19",
+          "type": "flight",
+          "phase": "private-5",
+          "title": "Towered-airport landing mission",
+          "targetHours": 2.5,
+          "objective": "Complete the towered-airport full-stop landing requirement when the tower is operating and conditions are appropriate.",
+          "prerequisites": ["P-18"],
+          "acs": ["PA.III", "PA.IV", "PA.VI"],
+          "requirements": ["private-towered-landings"],
+          "riskControls": ["Operating-tower verification", "ATC workload", "Go-around criteria"],
+          "completionStandard": "The learner records the actual tower operation and full-stop landing facts.",
+          "sources": ["cfi-pilot-curriculum/03-private/01-flight-syllabus.md", "cfi-pilot-curriculum/03-private/02-compliance-and-overlap-matrix.md"]
+        },
+        {
+          "id": "P-20",
+          "type": "flight",
+          "phase": "private-7",
+          "title": "Advanced integrated review",
+          "targetHours": 2.0,
+          "objective": "Review ground reference, steep turns, stalls, emergency operations, forward slip, short and soft fields, navigation, and changing weather.",
+          "prerequisites": ["P-15", "P-16", "P-19"],
+          "acs": ["PA.V", "PA.VII", "PA.IX"],
+          "requirements": [],
+          "riskControls": ["ACS task selection", "Weather and traffic reassessment", "Discontinue criteria"],
+          "completionStandard": "The learner identifies remaining ACS gaps and assigns a targeted correction.",
+          "sources": ["cfi-pilot-curriculum/03-private/01-flight-syllabus.md", "cfi-pilot-curriculum/03-private/03-stage-checks.md"]
+        },
+        {
+          "id": "P-21",
+          "type": "flight",
+          "phase": "private-7",
+          "title": "Internal private stage check",
+          "targetHours": 2.0,
+          "objective": "Plan and brief a realistic mission, perform selected ACS tasks, and complete an oral review without excessive coaching.",
+          "prerequisites": ["P-20"],
+          "acs": ["PA.I", "PA.II", "PA.III", "PA.IV", "PA.V", "PA.VI", "PA.VII", "PA.IX", "PA.XI", "PA.XII"],
+          "requirements": [],
+          "riskControls": ["Independent observation", "Safety intervention", "Complete, repeat, or remediate rating"],
+          "completionStandard": "The learner receives a documented stage rating and a specific next action.",
+          "sources": ["cfi-pilot-curriculum/03-private/03-stage-checks.md"]
+        },
+        {
+          "id": "P-22",
+          "type": "flight",
+          "phase": "private-7",
+          "title": "Practical-test preparation",
+          "targetHours": 3.0,
+          "objective": "Conduct dedicated practical-test preparation within the preceding two calendar months using a realistic profile and current ACS.",
+          "prerequisites": ["P-21"],
+          "acs": ["PA.I", "PA.II", "PA.III", "PA.IV", "PA.V", "PA.VI", "PA.VII", "PA.IX", "PA.XI", "PA.XII"],
+          "requirements": ["private-test-preparation"],
+          "riskControls": ["Test-month verification", "No manufactured requirement credit", "Fatigue and aircraft readiness"],
+          "completionStandard": "The actual preparation, timing, tasks, and records support any claimed credit.",
+          "sources": ["cfi-pilot-curriculum/03-private/01-flight-syllabus.md", "cfi-pilot-curriculum/01-regulatory-map.md"]
+        },
+        {
+          "id": "P-23",
+          "type": "flight",
+          "phase": "private-7",
+          "title": "Final preparation or aircraft familiarization",
+          "targetHours": 1.5,
+          "objective": "Complete only targeted remediation, final aircraft familiarization, or test-day planning that improves readiness.",
+          "prerequisites": ["P-22"],
+          "acs": ["PA.I", "PA.II", "PA.III", "PA.IV", "PA.VI", "PA.IX"],
+          "requirements": [],
+          "riskControls": ["Documented need", "Rest and workload planning", "Final aircraft records review"],
+          "completionStandard": "The learner and CFI agree on remaining preparation and records work.",
+          "sources": ["cfi-pilot-curriculum/03-private/01-flight-syllabus.md"]
+        }
+      ],
+      "stageChecks": [
+        {
+          "id": "private-stage-1",
+          "phase": "private-1",
+          "title": "Orientation and basic control",
+          "ratingOptions": ["complete", "repeat", "remediate"],
+          "checks": ["Safe preflight and cockpit setup", "Positive aircraft control", "Checklist and outside scan", "Stable approach or timely go-around"]
+        },
+        {
+          "id": "private-stage-2",
+          "phase": "private-2",
+          "title": "Pattern and emergency fundamentals",
+          "ratingOptions": ["complete", "repeat", "remediate"],
+          "checks": ["Normal and crosswind operations", "Go-around decision", "Slow flight and stall awareness", "Simulated emergency priorities"]
+        },
+        {
+          "id": "private-stage-3",
+          "phase": "private-3",
+          "title": "Pre-solo evaluation",
+          "ratingOptions": ["complete", "repeat", "remediate"],
+          "checks": ["Eligibility and records", "Pre-solo knowledge", "Required endorsement", "Local airport and aircraft readiness"]
+        },
+        {
+          "id": "private-stage-4",
+          "phase": "private-5",
+          "title": "Cross-country readiness",
+          "ratingOptions": ["complete", "repeat", "remediate"],
+          "checks": ["Current sources and nav log", "Fuel and alternate planning", "Airspace and communications", "Early diversion decision"]
+        },
+        {
+          "id": "private-stage-5",
+          "phase": "private-6",
+          "title": "Night and instrument readiness",
+          "ratingOptions": ["complete", "repeat", "remediate"],
+          "checks": ["Night visual and runway risks", "Lighting and equipment", "View-limiting-device procedure", "Safe workload management"]
+        },
+        {
+          "id": "private-stage-6",
+          "phase": "private-7",
+          "title": "Practical-test readiness",
+          "ratingOptions": ["complete", "repeat", "remediate"],
+          "checks": ["Experience ledger", "ACS task performance", "Oral source use", "Endorsements and aircraft documents"]
+        }
+      ]
+    },
+    {
+      "id": "commercial-asel",
+      "title": "Commercial Pilot ASEL",
+      "certificate": "Commercial Pilot",
+      "category": "Airplane",
+      "class": "Single-Engine Land",
+      "regulation": "14 CFR § 61.129(a)",
+      "sourcePath": "cfi-pilot-curriculum/04-commercial/01-flight-syllabus.md",
+      "description": "A commercial ASEL path for applicants with an audited private-pilot foundation, qualifying aircraft, and professional decision-making goals.",
+      "phases": [
+        {
+          "id": "commercial-1",
+          "name": "Baseline and eligibility",
+          "description": "Audit certificates, hours, instrument status, aircraft, and commercial training path.",
+          "gate": "The applicant's records and qualifying aircraft are verified for the planned credit."
+        },
+        {
+          "id": "commercial-2",
+          "name": "Commercial aircraft control",
+          "description": "Energy management, precision, configuration, performance, and systems discipline.",
+          "gate": "The applicant manages energy, configuration, workload, and precision at a commercial standard."
+        },
+        {
+          "id": "commercial-3",
+          "name": "Commercial maneuvers",
+          "description": "Commercial maneuver theory, clearing, precision, correction, and safe discontinuation.",
+          "gate": "The applicant can brief, perform, correct, and discontinue each maneuver safely."
+        },
+        {
+          "id": "commercial-4",
+          "name": "Instrument and advanced systems",
+          "description": "Instrument training, qualifying aircraft, automation, high-altitude knowledge, and failures.",
+          "gate": "The applicant safely performs required instrument and advanced-system tasks."
+        },
+        {
+          "id": "commercial-5",
+          "name": "Experience missions",
+          "description": "Day, night, long cross-country, towered landing, and PIC decision-making missions.",
+          "gate": "The applicant can plan and conduct professional PIC missions with margins."
+        },
+        {
+          "id": "commercial-6",
+          "name": "Time building",
+          "description": "Useful operational missions that build audited categories without chasing numbers.",
+          "gate": "Each flight has a useful purpose and accurate records."
+        },
+        {
+          "id": "commercial-7",
+          "name": "Practical-test preparation",
+          "description": "ACS, oral, records, endorsements, and evaluator readiness.",
+          "gate": "All ACS tasks, experience categories, endorsements, and documents are complete."
+        }
+      ],
+      "requirements": [
+        {
+          "id": "commercial-total-flight-time",
+          "label": "Total flight time as a pilot",
+          "required": 250,
+          "unit": "hours",
+          "field": "total_hours",
+          "kind": "hours",
+          "basis": "14 CFR § 61.129(a)",
+          "source": "cfi-pilot-curriculum/05-instructor-tools/01-progress-and-hour-audit.md"
+        },
+        {
+          "id": "commercial-powered-aircraft-time",
+          "label": "Powered-aircraft time",
+          "required": 100,
+          "unit": "hours",
+          "field": "powered_aircraft_hours",
+          "kind": "hours",
+          "basis": "14 CFR § 61.129(a)",
+          "source": "cfi-pilot-curriculum/05-instructor-tools/01-progress-and-hour-audit.md"
+        },
+        {
+          "id": "commercial-airplane-time",
+          "label": "Airplane time",
+          "required": 50,
+          "unit": "hours",
+          "field": "airplane_hours",
+          "kind": "hours",
+          "basis": "14 CFR § 61.129(a)",
+          "source": "cfi-pilot-curriculum/05-instructor-tools/01-progress-and-hour-audit.md"
+        },
+        {
+          "id": "commercial-pic-time",
+          "label": "PIC time",
+          "required": 100,
+          "unit": "hours",
+          "field": "pic_hours",
+          "kind": "hours",
+          "basis": "14 CFR § 61.129(a)",
+          "source": "cfi-pilot-curriculum/05-instructor-tools/01-progress-and-hour-audit.md"
+        },
+        {
+          "id": "commercial-pic-airplane-time",
+          "label": "PIC airplane time",
+          "required": 50,
+          "unit": "hours",
+          "field": "pic_airplane_hours",
+          "kind": "hours",
+          "basis": "14 CFR § 61.129(a)",
+          "source": "cfi-pilot-curriculum/05-instructor-tools/01-progress-and-hour-audit.md"
+        },
+        {
+          "id": "commercial-pic-cross-country",
+          "label": "PIC cross-country time",
+          "required": 50,
+          "unit": "hours",
+          "field": "pic_cross_country_hours",
+          "kind": "hours",
+          "basis": "14 CFR § 61.129(a)",
+          "source": "cfi-pilot-curriculum/05-instructor-tools/01-progress-and-hour-audit.md"
+        },
+        {
+          "id": "commercial-pic-airplane-cross-country",
+          "label": "PIC airplane cross-country time",
+          "required": 10,
+          "unit": "hours",
+          "field": "pic_airplane_cross_country_hours",
+          "kind": "hours",
+          "basis": "14 CFR § 61.129(a)",
+          "source": "cfi-pilot-curriculum/05-instructor-tools/01-progress-and-hour-audit.md"
+        },
+        {
+          "id": "commercial-area-training",
+          "label": "Commercial-area training",
+          "required": 20,
+          "unit": "hours",
+          "field": "commercial_training_hours",
+          "kind": "hours",
+          "basis": "14 CFR § 61.129(a)(3)",
+          "source": "cfi-pilot-curriculum/05-instructor-tools/01-progress-and-hour-audit.md"
+        },
+        {
+          "id": "commercial-instrument-training",
+          "label": "Instrument training with a view-limiting device",
+          "required": 10,
+          "unit": "hours",
+          "field": "instrument_hours",
+          "kind": "hours",
+          "basis": "14 CFR § 61.129(a)(3)(i)",
+          "source": "cfi-pilot-curriculum/05-instructor-tools/01-progress-and-hour-audit.md"
+        },
+        {
+          "id": "commercial-instrument-single-engine",
+          "label": "Instrument training in a single-engine airplane",
+          "required": 5,
+          "unit": "hours",
+          "field": "instrument_single_engine_hours",
+          "kind": "hours",
+          "basis": "14 CFR § 61.129(a)(3)(i)",
+          "source": "cfi-pilot-curriculum/05-instructor-tools/01-progress-and-hour-audit.md"
+        },
+        {
+          "id": "commercial-qualifying-aircraft",
+          "label": "Complex, TAA, or turbine training",
+          "required": 10,
+          "unit": "hours",
+          "field": "qualifying_aircraft_training_hours",
+          "kind": "hours",
+          "basis": "14 CFR § 61.129(a)(3)(ii)",
+          "source": "cfi-pilot-curriculum/05-instructor-tools/01-progress-and-hour-audit.md"
+        },
+        {
+          "id": "commercial-day-cross-country",
+          "label": "Day cross-country over 100 NM",
+          "required": 1,
+          "unit": "qualifying flight",
+          "field": "day_cross_country_count",
+          "kind": "count",
+          "basis": "14 CFR § 61.129(a)(3)(iii)",
+          "source": "cfi-pilot-curriculum/05-instructor-tools/01-progress-and-hour-audit.md"
+        },
+        {
+          "id": "commercial-night-cross-country",
+          "label": "Night cross-country over 100 NM",
+          "required": 1,
+          "unit": "qualifying flight",
+          "field": "night_cross_country_count",
+          "kind": "count",
+          "basis": "14 CFR § 61.129(a)(3)(iv)",
+          "source": "cfi-pilot-curriculum/05-instructor-tools/01-progress-and-hour-audit.md"
+        },
+        {
+          "id": "commercial-test-preparation",
+          "label": "Practical-test preparation in the preceding two calendar months",
+          "required": 3,
+          "unit": "hours",
+          "field": "test_prep_hours",
+          "kind": "hours",
+          "basis": "14 CFR § 61.129(a)(3)(v)",
+          "source": "cfi-pilot-curriculum/05-instructor-tools/01-progress-and-hour-audit.md"
+        },
+        {
+          "id": "commercial-area-pic",
+          "label": "Solo or PIC-with-CFI commercial-area time",
+          "required": 10,
+          "unit": "hours",
+          "field": "commercial_area_hours",
+          "kind": "hours",
+          "basis": "14 CFR § 61.129(a)(4)",
+          "source": "cfi-pilot-curriculum/05-instructor-tools/01-progress-and-hour-audit.md"
+        },
+        {
+          "id": "commercial-long-cross-country",
+          "label": "300 NM cross-country with required points",
+          "required": 1,
+          "unit": "qualifying flight",
+          "field": "commercial_long_cross_country_count",
+          "kind": "count",
+          "basis": "14 CFR § 61.129(a)(4)(i)",
+          "source": "cfi-pilot-curriculum/05-instructor-tools/01-progress-and-hour-audit.md"
+        },
+        {
+          "id": "commercial-night-vfr",
+          "label": "Night VFR time",
+          "required": 5,
+          "unit": "hours",
+          "field": "night_vfr_hours",
+          "kind": "hours",
+          "basis": "14 CFR § 61.129(a)(4)(ii)",
+          "source": "cfi-pilot-curriculum/05-instructor-tools/01-progress-and-hour-audit.md"
+        },
+        {
+          "id": "commercial-towered-night-landings",
+          "label": "Towered night takeoffs and landings",
+          "required": 10,
+          "unit": "landings",
+          "field": "towered_night_full_stop_landings",
+          "kind": "count",
+          "basis": "14 CFR § 61.129(a)(4)(ii)",
+          "source": "cfi-pilot-curriculum/05-instructor-tools/01-progress-and-hour-audit.md"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "C-01",
+          "type": "flight",
+          "phase": "commercial-1",
+          "title": "Commercial baseline and eligibility",
+          "targetHours": 2.0,
+          "objective": "Audit the record, check the aircraft, establish commercial standards, and identify instrument and qualifying-aircraft gaps.",
+          "prerequisites": [],
+          "acs": ["CA.I", "CA.II", "CA.XI"],
+          "requirements": [],
+          "riskControls": ["Records audit", "Aircraft eligibility check", "Medical and instrument-status review"],
+          "completionStandard": "The applicant can explain the training path, aircraft basis, and remaining category deficits.",
+          "sources": ["cfi-pilot-curriculum/04-commercial/01-flight-syllabus.md", "cfi-pilot-curriculum/04-commercial/04-stage-checks.md"]
+        },
+        {
+          "id": "C-02",
+          "type": "flight",
+          "phase": "commercial-1",
+          "title": "Qualifying-aircraft systems",
+          "targetHours": 2.0,
+          "objective": "Review gear, propeller, flaps, electrical, avionics, automation, abnormal indications, and configuration discipline.",
+          "prerequisites": ["C-01"],
+          "acs": ["CA.I", "CA.II", "CA.XI"],
+          "requirements": ["commercial-qualifying-aircraft"],
+          "riskControls": ["Aircraft eligibility proof", "POH/AFM limitations", "Automation fallback"],
+          "completionStandard": "The applicant can prove aircraft eligibility, configure it on time, and manage a system malfunction.",
+          "sources": ["cfi-pilot-curriculum/04-commercial/01-flight-syllabus.md", "cfi-pilot-curriculum/02-ground-training/03-lesson-plan-cards.md"]
+        },
+        {
+          "id": "C-03",
+          "type": "flight",
+          "phase": "commercial-2",
+          "title": "Commercial takeoffs and landings",
+          "targetHours": 2.0,
+          "objective": "Practice normal, short-field, soft-field, crosswind, rejected takeoff, and go-around operations with performance data.",
+          "prerequisites": ["C-02"],
+          "acs": ["CA.II", "CA.III", "CA.IV"],
+          "requirements": ["commercial-area-training"],
+          "riskControls": ["Performance margins", "Configuration discipline", "Go-around criteria"],
+          "completionStandard": "The applicant briefs and performs operations with commercial-level precision and margins.",
+          "sources": ["cfi-pilot-curriculum/04-commercial/01-flight-syllabus.md"]
+        },
+        {
+          "id": "C-04",
+          "type": "flight",
+          "phase": "commercial-2",
+          "title": "Steep turns and energy management",
+          "targetHours": 2.0,
+          "objective": "Manage load factor, energy, sight picture, clearing, and recovery planning in steep turns.",
+          "prerequisites": ["C-03"],
+          "acs": ["CA.V"],
+          "requirements": ["commercial-area-training"],
+          "riskControls": ["Clearing turns", "Entry altitude", "Abort criteria"],
+          "completionStandard": "The applicant corrects trends without sacrificing aircraft control or safety margins.",
+          "sources": ["cfi-pilot-curriculum/04-commercial/01-flight-syllabus.md", "cfi-pilot-curriculum/02-ground-training/03-lesson-plan-cards.md"]
+        },
+        {
+          "id": "C-05",
+          "type": "flight",
+          "phase": "commercial-3",
+          "title": "Steep spirals, chandelles, and lazy eights",
+          "targetHours": 2.0,
+          "objective": "Brief and perform commercial maneuvers with wind correction, energy planning, clearing, and safe recovery.",
+          "prerequisites": ["C-04"],
+          "acs": ["CA.V"],
+          "requirements": ["commercial-area-training"],
+          "riskControls": ["Entry altitude", "Clearing", "Discontinue criteria"],
+          "completionStandard": "The applicant can teach back the maneuver, identify an unsafe trend, and discontinue safely.",
+          "sources": ["cfi-pilot-curriculum/04-commercial/01-flight-syllabus.md", "cfi-pilot-curriculum/02-ground-training/03-lesson-plan-cards.md"]
+        },
+        {
+          "id": "C-06",
+          "type": "flight",
+          "phase": "commercial-3",
+          "title": "Eights on pylons, stalls, and emergencies",
+          "targetHours": 2.0,
+          "objective": "Practice eights on pylons, slow flight, stalls, spin awareness, emergency operations, and systems malfunctions.",
+          "prerequisites": ["C-05"],
+          "acs": ["CA.V", "CA.VII", "CA.IX"],
+          "requirements": ["commercial-area-training"],
+          "riskControls": ["Wind and pivotal-altitude review", "Safe altitude", "Approved emergency simulations"],
+          "completionStandard": "The applicant prioritizes control, landing options, communication, and checklist use.",
+          "sources": ["cfi-pilot-curriculum/04-commercial/01-flight-syllabus.md"]
+        },
+        {
+          "id": "C-07",
+          "type": "flight",
+          "phase": "commercial-4",
+          "title": "Instrument block one",
+          "targetHours": 3.0,
+          "objective": "Practice attitude instrument flying, partial panel, unusual-attitude recovery, navigation, and communications.",
+          "prerequisites": ["C-02"],
+          "acs": ["CA.I", "CA.VI", "CA.IX"],
+          "requirements": ["commercial-instrument-training", "commercial-instrument-single-engine"],
+          "riskControls": ["View-limiting-device procedure", "Positive control exchange", "Workload limits"],
+          "completionStandard": "The applicant maintains control and manages instrument workload without fixation.",
+          "sources": ["cfi-pilot-curriculum/04-commercial/01-flight-syllabus.md", "cfi-pilot-curriculum/02-ground-training/03-lesson-plan-cards.md"]
+        },
+        {
+          "id": "C-08",
+          "type": "flight",
+          "phase": "commercial-4",
+          "title": "Instrument block two",
+          "targetHours": 3.0,
+          "objective": "Practice intercepting and tracking, radar services, automation, workload, diversion, and instrument failures.",
+          "prerequisites": ["C-07"],
+          "acs": ["CA.I", "CA.VI", "CA.IX"],
+          "requirements": ["commercial-instrument-training", "commercial-instrument-single-engine"],
+          "riskControls": ["Partial-panel fallback", "Safe device use", "Early diversion decision"],
+          "completionStandard": "The applicant can continue, divert, or terminate based on control and situational awareness.",
+          "sources": ["cfi-pilot-curriculum/04-commercial/01-flight-syllabus.md"]
+        },
+        {
+          "id": "C-09",
+          "type": "flight",
+          "phase": "commercial-5",
+          "title": "Day cross-country over 100 NM",
+          "targetHours": 2.5,
+          "objective": "Conduct a day cross-country with performance, navigation, ATC, diversion, and operational scenarios.",
+          "prerequisites": ["C-06", "C-08"],
+          "acs": ["CA.I", "CA.II", "CA.VI", "CA.IX"],
+          "requirements": ["commercial-day-cross-country", "commercial-area-training"],
+          "riskControls": ["Performance margin", "Alternate and fuel plan", "Changing-weather trigger"],
+          "completionStandard": "The applicant performs PIC duties, stays ahead of the aircraft, and documents actual distance and route.",
+          "sources": ["cfi-pilot-curriculum/04-commercial/01-flight-syllabus.md", "cfi-pilot-curriculum/04-commercial/02-compliance-and-overlap-matrix.md"]
+        },
+        {
+          "id": "C-10",
+          "type": "flight",
+          "phase": "commercial-5",
+          "title": "Night cross-country over 100 NM",
+          "targetHours": 2.5,
+          "objective": "Conduct a night cross-country with weather, lighting, navigation, fuel, and arrival planning.",
+          "prerequisites": ["C-09"],
+          "acs": ["CA.I", "CA.III", "CA.VI", "CA.IX"],
+          "requirements": ["commercial-night-cross-country", "commercial-night-vfr"],
+          "riskControls": ["Night weather margins", "Fatigue check", "Lighting and fuel review"],
+          "completionStandard": "The applicant changes or stops the plan when fatigue, weather, runway, or aircraft risk rises.",
+          "sources": ["cfi-pilot-curriculum/04-commercial/01-flight-syllabus.md"]
+        },
+        {
+          "id": "C-11",
+          "type": "flight",
+          "phase": "commercial-5",
+          "title": "Night towered landing block",
+          "targetHours": 3.0,
+          "objective": "Build night VFR time and towered full-stop takeoffs and landings across as many safe flights as needed.",
+          "prerequisites": ["C-10"],
+          "acs": ["CA.III", "CA.IV", "CA.VI"],
+          "requirements": ["commercial-night-vfr", "commercial-towered-night-landings"],
+          "riskControls": ["Operating tower verification", "Fatigue stop criteria", "Full-stop landing facts"],
+          "completionStandard": "The applicant records actual tower operation, night conditions, and landing facts.",
+          "sources": ["cfi-pilot-curriculum/04-commercial/01-flight-syllabus.md", "cfi-pilot-curriculum/04-commercial/02-compliance-and-overlap-matrix.md"]
+        },
+        {
+          "id": "C-12",
+          "type": "flight",
+          "phase": "commercial-5",
+          "title": "Required 300 NM cross-country",
+          "targetHours": 4.5,
+          "objective": "Plan and conduct the commercial long cross-country with three points, a 250 NM point, alternates, performance, and reserves.",
+          "prerequisites": ["C-09", "C-10", "C-11"],
+          "acs": ["CA.I", "CA.II", "CA.VI", "CA.IX", "CA.XI"],
+          "requirements": ["commercial-long-cross-country", "commercial-area-pic"],
+          "riskControls": ["Distance and landing-point verification", "Payload and performance", "Turn-back and diversion triggers"],
+          "completionStandard": "The applicant records actual airports, distances, role, PIC duties, conditions, and changed decisions.",
+          "sources": ["cfi-pilot-curriculum/04-commercial/01-flight-syllabus.md", "cfi-pilot-curriculum/04-commercial/02-compliance-and-overlap-matrix.md"]
+        },
+        {
+          "id": "C-13",
+          "type": "flight",
+          "phase": "commercial-6",
+          "title": "Commercial-area PIC mission",
+          "targetHours": 3.0,
+          "objective": "Build commercial-area PIC time through route planning, changing weather, diversion, abnormal systems, and professional records.",
+          "prerequisites": ["C-12"],
+          "acs": ["CA.I", "CA.VI", "CA.IX", "CA.XI"],
+          "requirements": ["commercial-area-pic"],
+          "riskControls": ["Useful mission purpose", "Passenger and cargo review", "Postflight discrepancy report"],
+          "completionStandard": "The applicant performs PIC duties without continuous prompting and changes the plan early.",
+          "sources": ["cfi-pilot-curriculum/04-commercial/01-flight-syllabus.md", "cfi-pilot-curriculum/04-commercial/03-time-building-and-efficiency.md"]
+        },
+        {
+          "id": "C-14",
+          "type": "flight",
+          "phase": "commercial-6",
+          "title": "Multi-leg operational mission",
+          "targetHours": 3.0,
+          "objective": "Use payload, performance, ATC changes, emergency or return decisions, and qualifying-aircraft systems where useful.",
+          "prerequisites": ["C-13"],
+          "acs": ["CA.I", "CA.II", "CA.VI", "CA.IX", "CA.XI"],
+          "requirements": ["commercial-area-pic", "commercial-qualifying-aircraft"],
+          "riskControls": ["Payload and CG", "Automation mode awareness", "Maintenance and discrepancy review"],
+          "completionStandard": "The applicant manages a multi-leg mission with professional records and useful operational purpose.",
+          "sources": ["cfi-pilot-curriculum/04-commercial/01-flight-syllabus.md"]
+        },
+        {
+          "id": "C-15",
+          "type": "flight",
+          "phase": "commercial-7",
+          "title": "Internal commercial stage check",
+          "targetHours": 2.0,
+          "objective": "Plan and brief a commercial mission, perform selected maneuvers, handle a scenario, and complete an oral review.",
+          "prerequisites": ["C-14"],
+          "acs": ["CA.I", "CA.II", "CA.III", "CA.IV", "CA.V", "CA.VI", "CA.VII", "CA.IX", "CA.XI"],
+          "requirements": [],
+          "riskControls": ["Independent observation", "Safety intervention", "Complete, repeat, or remediate rating"],
+          "completionStandard": "The applicant receives a documented stage rating and targeted corrections.",
+          "sources": ["cfi-pilot-curriculum/04-commercial/04-stage-checks.md"]
+        },
+        {
+          "id": "C-16",
+          "type": "flight",
+          "phase": "commercial-7",
+          "title": "Commercial practical-test preparation",
+          "targetHours": 3.0,
+          "objective": "Conduct dedicated practical-test preparation within the preceding two calendar months in the intended aircraft configuration.",
+          "prerequisites": ["C-15"],
+          "acs": ["CA.I", "CA.II", "CA.III", "CA.IV", "CA.V", "CA.VI", "CA.VII", "CA.IX", "CA.XI"],
+          "requirements": ["commercial-test-preparation"],
+          "riskControls": ["Test-month verification", "Representative profile", "Aircraft and records readiness"],
+          "completionStandard": "The actual preparation, timing, tasks, and records support any claimed credit.",
+          "sources": ["cfi-pilot-curriculum/04-commercial/01-flight-syllabus.md", "cfi-pilot-curriculum/01-regulatory-map.md"]
+        },
+        {
+          "id": "C-17",
+          "type": "flight",
+          "phase": "commercial-7",
+          "title": "Targeted remediation or final familiarization",
+          "targetHours": 2.0,
+          "objective": "Address documented ACS, aircraft, oral, or records gaps before a recommendation.",
+          "prerequisites": ["C-16"],
+          "acs": ["CA.I", "CA.II", "CA.IV", "CA.V", "CA.VI", "CA.VII", "CA.IX"],
+          "requirements": [],
+          "riskControls": ["Documented need", "Rest and workload planning", "Final aircraft records review"],
+          "completionStandard": "The applicant and CFI agree on remaining preparation and records work.",
+          "sources": ["cfi-pilot-curriculum/04-commercial/01-flight-syllabus.md"]
+        },
+        {
+          "id": "C-TB",
+          "type": "flight",
+          "phase": "commercial-6",
+          "title": "Useful commercial time building",
+          "targetHours": 3.0,
+          "objective": "Repeat purposeful PIC missions that build remaining audited categories while improving operational judgment.",
+          "prerequisites": ["C-12"],
+          "acs": ["CA.I", "CA.VI", "CA.IX", "CA.XI"],
+          "requirements": ["commercial-area-pic"],
+          "riskControls": ["Useful operational purpose", "No number chasing", "Weather, fatigue, and maintenance margins"],
+          "completionStandard": "Each flight has a documented mission, decision, and postflight record.",
+          "sources": ["cfi-pilot-curriculum/04-commercial/01-flight-syllabus.md", "cfi-pilot-curriculum/04-commercial/03-time-building-and-efficiency.md"]
+        }
+      ],
+      "stageChecks": [
+        {
+          "id": "commercial-stage-1",
+          "phase": "commercial-1",
+          "title": "Commercial baseline and eligibility",
+          "ratingOptions": ["complete", "repeat", "remediate"],
+          "checks": ["Private certificate or qualifying basis", "Medical or operating qualification", "Audited totals", "Instrument status and qualifying aircraft"]
+        },
+        {
+          "id": "commercial-stage-2",
+          "phase": "commercial-2",
+          "title": "Qualifying-aircraft proficiency",
+          "ratingOptions": ["complete", "repeat", "remediate"],
+          "checks": ["Aircraft eligibility", "Systems and limitations", "Configuration discipline", "Automation fallback"]
+        },
+        {
+          "id": "commercial-stage-3",
+          "phase": "commercial-3",
+          "title": "Commercial maneuvers",
+          "ratingOptions": ["complete", "repeat", "remediate"],
+          "checks": ["Maneuver briefing", "Clearing and entry", "Energy and precision", "Safe abort or recovery"]
+        },
+        {
+          "id": "commercial-stage-4",
+          "phase": "commercial-4",
+          "title": "Instrument and high-altitude readiness",
+          "ratingOptions": ["complete", "repeat", "remediate"],
+          "checks": ["View-limiting device", "Instrument scan", "Partial panel and navigation", "Oxygen and high-altitude knowledge"]
+        },
+        {
+          "id": "commercial-stage-5",
+          "phase": "commercial-5",
+          "title": "Cross-country and PIC decisions",
+          "ratingOptions": ["complete", "repeat", "remediate"],
+          "checks": ["Day and night routes", "300 NM verification", "Performance and fuel margins", "No-go, turn-back, and diversion triggers"]
+        },
+        {
+          "id": "commercial-stage-6",
+          "phase": "commercial-7",
+          "title": "Practical-test readiness",
+          "ratingOptions": ["complete", "repeat", "remediate"],
+          "checks": ["§ 61.129 categories", "ACS performance", "Oral and source use", "Endorsements and evaluator documents"]
+        }
+      ]
+    }
+  ],
+  "lessonCards": [
+    {
+      "id": "regulatory-source-navigation",
+      "title": "Regulatory source navigation",
+      "objective": "Locate and apply the current regulation that controls a certification or operating question.",
+      "sources": ["cfi-pilot-curriculum/02-ground-training/03-lesson-plan-cards.md", "cfi-pilot-curriculum/01-regulatory-map.md"]
+    },
+    {
+      "id": "weather-go-no-go",
+      "title": "Weather and go/no-go decision",
+      "objective": "Form a weather picture, identify hazards, set triggers, and make a conservative decision.",
+      "sources": ["cfi-pilot-curriculum/02-ground-training/03-lesson-plan-cards.md"]
+    },
+    {
+      "id": "aircraft-systems",
+      "title": "Aircraft systems and abnormal indications",
+      "objective": "Recognize an abnormal indication and choose the correct checklist, diversion, or landing decision.",
+      "sources": ["cfi-pilot-curriculum/02-ground-training/03-lesson-plan-cards.md"]
+    },
+    {
+      "id": "performance-margins",
+      "title": "Performance, weight, balance, and margins",
+      "objective": "Calculate a performance result and decide whether the operation has a sufficient margin.",
+      "sources": ["cfi-pilot-curriculum/02-ground-training/03-lesson-plan-cards.md"]
+    },
+    {
+      "id": "airspace-communications",
+      "title": "Airspace, charts, and communications",
+      "objective": "Plan and conduct a route through local airspace with current charts, airport sources, and clear communications.",
+      "sources": ["cfi-pilot-curriculum/02-ground-training/03-lesson-plan-cards.md"]
+    },
+    {
+      "id": "cross-country-diversion",
+      "title": "Cross-country planning and diversion",
+      "objective": "Create a complete navigation plan and divert before the original plan becomes unsafe.",
+      "sources": ["cfi-pilot-curriculum/02-ground-training/03-lesson-plan-cards.md"]
+    },
+    {
+      "id": "emergency-priorities",
+      "title": "Emergency priorities",
+      "objective": "Manage a simulated emergency using aircraft control, landing options, communication, and checklist discipline.",
+      "sources": ["cfi-pilot-curriculum/02-ground-training/03-lesson-plan-cards.md"]
+    },
+    {
+      "id": "basic-instrument-reference",
+      "title": "Basic instrument reference",
+      "objective": "Control the airplane solely by reference to instruments and recognize when the exercise must stop.",
+      "sources": ["cfi-pilot-curriculum/02-ground-training/03-lesson-plan-cards.md"]
+    },
+    {
+      "id": "night-operations",
+      "title": "Night operations",
+      "objective": "Plan and conduct a night flight while managing visual limitations, lighting, weather, fuel, navigation, and runway risks.",
+      "sources": ["cfi-pilot-curriculum/02-ground-training/03-lesson-plan-cards.md"]
+    },
+    {
+      "id": "commercial-maneuver-theory",
+      "title": "Commercial maneuver theory",
+      "objective": "Explain the purpose, aerodynamics, risk controls, energy plan, and recovery for commercial maneuvers.",
+      "sources": ["cfi-pilot-curriculum/02-ground-training/03-lesson-plan-cards.md"]
+    },
+    {
+      "id": "qualifying-aircraft-transition",
+      "title": "Complex or TAA transition",
+      "objective": "Verify aircraft eligibility and manage the additional workload of a complex or technically advanced airplane.",
+      "sources": ["cfi-pilot-curriculum/02-ground-training/03-lesson-plan-cards.md"]
+    },
+    {
+      "id": "high-altitude-operations",
+      "title": "High-altitude operations",
+      "objective": "Identify physiological, equipment, and regulatory risks associated with high-altitude operations.",
+      "sources": ["cfi-pilot-curriculum/02-ground-training/03-lesson-plan-cards.md"]
+    },
+    {
+      "id": "oral-practical-source-drill",
+      "title": "Oral and practical-test source drill",
+      "objective": "Answer an oral question by finding and applying the correct source and connecting it to an observable task.",
+      "sources": ["cfi-pilot-curriculum/02-ground-training/03-lesson-plan-cards.md"]
+    }
+  ]
+}

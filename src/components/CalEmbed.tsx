@@ -5,16 +5,21 @@ function normalizeCalLink(raw: string): string {
   return raw.trim().replace(/^['"]+|['"]+$/g, "").trim();
 }
 
-function buildEmbedUrl(calLink: string): string {
+function buildCalUrl(calLink: string): string {
   const trimmed = normalizeCalLink(calLink);
-  const base = trimmed.startsWith("http")
+  return trimmed.startsWith("http")
     ? trimmed.replace(/\/$/, "")
     : `https://cal.com/${trimmed.replace(/^\//, "")}`;
+}
+
+function buildEmbedUrl(calLink: string): string {
+  const base = buildCalUrl(calLink);
   const hasQuery = base.includes("?");
   return `${base}${hasQuery ? "&" : "?"}embed=true`;
 }
 
 const MOBILE_MEDIA = "(max-width: 767px)";
+const CAL_LOAD_TIMEOUT_MS = 5000;
 
 /** Height Cal.com sends for the embedded document; keep in sync with their embed iframe messaging. */
 function calDimensionHeight(payload: unknown): number | null {
@@ -28,11 +33,21 @@ function calDimensionHeight(payload: unknown): number | null {
   return Math.ceil(h);
 }
 
-export function CalEmbed() {
-  const calLink = normalizeCalLink(import.meta.env.VITE_CAL_LINK ?? "");
+type CalEmbedProps = {
+  calLink?: string;
+};
+
+export function CalEmbed({ calLink: providedCalLink }: CalEmbedProps = {}) {
+  const calLink = normalizeCalLink(
+    providedCalLink ?? import.meta.env.VITE_CAL_LINK ?? "",
+  );
+  const schedulerUrl = calLink ? buildCalUrl(calLink) : "";
+  const src = calLink ? buildEmbedUrl(calLink) : "";
   const iframeRef = useRef<HTMLIFrameElement>(null);
   const [isNarrow, setIsNarrow] = useState(false);
   const [mobileHeightPx, setMobileHeightPx] = useState<number | null>(null);
+  const [isLoading, setIsLoading] = useState(Boolean(src));
+  const [hasError, setHasError] = useState(false);
 
   useEffect(() => {
     const mql = window.matchMedia(MOBILE_MEDIA);
@@ -60,7 +75,18 @@ export function CalEmbed() {
     return () => window.removeEventListener("message", onMessage);
   }, [isNarrow]);
 
-  if (!calLink) {
+  useEffect(() => {
+    if (!src) return;
+
+    // The iframe can finish before React hydrates the prerendered document.
+    const timeout = window.setTimeout(
+      () => setIsLoading(false),
+      CAL_LOAD_TIMEOUT_MS,
+    );
+    return () => window.clearTimeout(timeout);
+  }, [src]);
+
+  if (!src) {
     return (
       <div className="cal-placeholder card">
         <p>
@@ -72,24 +98,65 @@ export function CalEmbed() {
           Connect Stripe in your Cal.com dashboard for paid event types; payments run through Cal, not on this
           site.
         </p>
+        <p style={{ marginTop: "1rem" }}>
+          If you need help scheduling flight instruction near N57, email{" "}
+          <a href="mailto:info@flogausaviation.com">info@flogausaviation.com</a>{" "}
+          or call <a href="tel:+13023795071">+1 (302) 379-5071</a>.
+        </p>
       </div>
     );
   }
 
-  const src = buildEmbedUrl(calLink);
-
   return (
     <div className="cal-embed-wrap">
-      <iframe
-        ref={iframeRef}
-        title="Schedule with Flogaus Aviation — Cal.com"
-        src={src}
-        allow="payment *"
-        scrolling={isNarrow ? "no" : undefined}
-        style={
-          isNarrow && mobileHeightPx != null ? { height: `${mobileHeightPx}px` } : undefined
-        }
-      />
+      <div className="cal-embed__bar">
+        <p>Availability and payment are handled securely through Cal.com.</p>
+        <a
+          className="cal-embed__link"
+          href={schedulerUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Open scheduler
+        </a>
+      </div>
+      <div className="cal-embed__frame">
+        {isLoading || hasError ? (
+          <div
+            className={`cal-embed__loading${hasError ? " cal-embed__loading--error" : ""}`}
+            role="status"
+            aria-live="polite"
+          >
+            <span className="cal-embed__loading-mark" aria-hidden="true" />
+            <span>
+              {hasError
+                ? "The scheduler could not load. Use the link above to continue."
+                : "Loading available times..."}
+            </span>
+          </div>
+        ) : null}
+        <iframe
+          ref={iframeRef}
+          title="Schedule with Flogaus Aviation - Cal.com"
+          src={src}
+          allow="payment *"
+          loading="eager"
+          scrolling={isNarrow ? "no" : undefined}
+          onLoad={() => {
+            setIsLoading(false);
+            setHasError(false);
+          }}
+          onError={() => {
+            setIsLoading(false);
+            setHasError(true);
+          }}
+          style={
+            isNarrow && mobileHeightPx != null
+              ? { height: `${mobileHeightPx}px` }
+              : undefined
+          }
+        />
+      </div>
     </div>
   );
 }
