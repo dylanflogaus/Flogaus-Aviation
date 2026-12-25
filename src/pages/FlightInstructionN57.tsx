@@ -9,9 +9,8 @@ export function FlightInstructionN57() {
             Flight instruction near New Garden Flying Field (N57)
           </h1>
           <p className="page-header__lede">
-            Structured, safety-first flight instruction based near N57 in
-            Toughkenamon, Pennsylvania, with convenient access for pilots near
-            Kennett Square and surrounding communities.
+            Safety-first instruction based near N57 in Toughkenamon,
+            Pennsylvania, for pilots near Kennett Square.
           </p>
         </div>
       </header>
@@ -23,21 +22,18 @@ export function FlightInstructionN57() {
               Flight training near Toughkenamon and Kennett Square
             </h2>
             <p>
-              Flogaus Aviation provides calm, focused instruction for pilots
-              who want clear standards and steady progress. Training is based
-              near New Garden Flying Field (N57), a convenient aviation
-              location for students in the Toughkenamon and Kennett Square
-              area.
+              Flogaus Aviation trains pilots who want clear standards and
+              steady progress. Instruction is based near New Garden Flying
+              Field (N57), a practical home field for students in Toughkenamon
+              and the Kennett Square area.
             </p>
             <p>
-              Each lesson is planned around your current experience, goals,
-              aircraft setup, and schedule. Contact the instructor before your
-              first lesson to confirm the right training plan and meeting
-              details.
+              Start with an intro call to confirm your goals, aircraft access,
+              and meeting details before the first booking.
             </p>
             <div className="hero__actions">
               <Link to="/booking" className="btn btn--primary">
-                Schedule instruction
+                Book an intro call
               </Link>
               <Link to="/contact" className="btn btn--ghost">
                 Ask a question
@@ -56,8 +52,8 @@ export function FlightInstructionN57() {
         <div className="container">
           <h2 id="training-options-heading">Training options</h2>
           <p className="section__lede">
-            Start with the goal you have today. The syllabus can be shaped
-            around your experience and the aircraft available for training.
+            Start with the goal you have today. The training plan can follow
+            your experience and the aircraft available.
           </p>
           <div className="card-grid">
             <article className="card">
@@ -70,16 +66,15 @@ export function FlightInstructionN57() {
             <article className="card">
               <h3>Instrument goals</h3>
               <p>
-                Discuss instrument procedures, decision-making, and proficiency
-                goals with a structured lesson plan for your current
-                certificate and aircraft.
+                Work instrument procedures, decision-making, and proficiency
+                with a structured plan for your certificate and aircraft.
               </p>
             </article>
             <article className="card">
               <h3>Recurrent and confidence training</h3>
               <p>
-                Refresh skills after time away, prepare for a new aircraft,
-                or build confidence with deliberate, safety-first practice.
+                Refresh skills after time away, prepare for a new aircraft, or
+                build confidence with deliberate, safety-first practice.
               </p>
             </article>
           </div>
@@ -92,24 +87,24 @@ export function FlightInstructionN57() {
             <h2 id="how-it-works-heading">How local flight instruction works</h2>
             <ol className="steps-list">
               <li>
-                <strong>Share your goal.</strong> Tell us whether you are
+                <strong>Book an intro call.</strong> Share whether you are
                 starting, returning to flying, preparing for a checkride, or
                 working on proficiency.
               </li>
               <li>
                 <strong>Confirm the details.</strong> We will discuss your
-                experience, aircraft access, scheduling needs, and the meeting
-                location near N57.
+                experience, aircraft access, schedule, and the meeting location
+                near N57.
               </li>
               <li>
-                <strong>Train with a plan.</strong> Every session has clear
+                <strong>Train with a plan.</strong> Every booking has clear
                 objectives, a focused debrief, and a practical next step.
               </li>
             </ol>
             <p className="local-page__closing">
               Looking for a flight instructor near you?{" "}
               <Link to="/contact">Contact Flogaus Aviation</Link> or{" "}
-              <Link to="/booking">request a time online</Link>.
+              <Link to="/booking">book an intro call</Link>.
             </p>
           </div>
         </div>
@@ -136,16 +131,16 @@ export function FlightInstructionN57() {
               <dt>What should I share before booking?</dt>
               <dd>
                 Share your current certificate or training goal, recent flight
-                experience, aircraft access, and scheduling needs.
+                experience, aircraft access, and scheduling needs on the intro
+                call.
               </dd>
             </div>
             <div>
               <dt>What training goals can I discuss?</dt>
               <dd>
-                Private pilot progress, instrument proficiency goals, recurrent
+                Private pilot progress, instrument proficiency, recurrent
                 training, and confidence-building are good starting points.
-                Contact the instructor to confirm the right fit and current
-                availability.
+                Use the intro call to confirm fit and current availability.
               </dd>
             </div>
             <div>

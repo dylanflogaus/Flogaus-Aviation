@@ -8,9 +8,7 @@ export function Footer() {
         <div>
           <h2 className="footer__title">Flogaus Aviation</h2>
           <p className="footer__text">
-            Structured, safety-first flight instruction near New Garden Flying
-            Field (N57) for pilots who want clear standards and steady
-            progress.
+            Safety-first flight instruction near New Garden Flying Field (N57).
           </p>
         </div>
         <div>
@@ -28,7 +26,7 @@ export function Footer() {
               <Link to="/contact">Contact</Link>
             </li>
             <li>
-              <Link to="/booking">Book a session</Link>
+              <Link to="/booking">Book an intro call</Link>
             </li>
           </ul>
         </div>
