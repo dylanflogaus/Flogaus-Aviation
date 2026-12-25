@@ -1,102 +1,152 @@
-import { Hero } from "../components/Hero";
 import { Link } from "react-router-dom";
+
+import { Hero } from "../components/Hero";
+
+function PrivatePilotIcon() {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path
+        d="M21 16.2v-1.7l-8-4.6V4.2a1.5 1.5 0 0 0-3 0v5.7l-8 4.6v1.7l8-2.3v5.2l-2.1 1.5v1.3L12 20.6l4.1 1.3v-1.3L14 19.1v-5.2l7 2.3Z"
+        fill="currentColor"
+      />
+    </svg>
+  );
+}
+
+function InstrumentIcon() {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <circle
+        cx="12"
+        cy="12"
+        r="8.25"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.75"
+      />
+      <circle cx="12" cy="12" r="1.35" fill="currentColor" />
+      <path
+        d="M12 12 16.4 8.4"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.75"
+        strokeLinecap="round"
+      />
+      <path
+        d="M12 5.1v1.5M12 17.4v1.5M5.1 12h1.5M17.4 12h1.5"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.75"
+        strokeLinecap="round"
+      />
+    </svg>
+  );
+}
+
+function RecurrentIcon() {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path
+        d="M7.2 8.1A6.4 6.4 0 0 1 18.4 10"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.75"
+        strokeLinecap="round"
+      />
+      <path
+        d="M18.6 6.4v3.8h-3.8"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.75"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M16.8 15.9A6.4 6.4 0 0 1 5.6 14"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.75"
+        strokeLinecap="round"
+      />
+      <path
+        d="M5.4 17.6v-3.8h3.8"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.75"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
+const TRAINING_FOCUS = [
+  {
+    title: "Private Pilot",
+    description:
+      "Build a solid foundation from first lesson through checkride with clear objectives each flight.",
+    Icon: PrivatePilotIcon,
+  },
+  {
+    title: "Instrument & Proficiency",
+    description:
+      "Sharpen instrument procedures and judgment so skills hold up when weather and workload rise.",
+    Icon: InstrumentIcon,
+  },
+  {
+    title: "Recurrent & Flight Review",
+    description:
+      "Return to the cockpit with a focused flight review and recurrent practice matched to your flying.",
+    Icon: RecurrentIcon,
+  },
+] as const;
+
+const BOOKING_STEPS = [
+  "Book an intro call",
+  "Confirm goals & aircraft",
+  "Fly with clear debriefs",
+] as const;
 
 export function Home() {
   return (
     <>
       <Hero />
-      <section className="section section--tight" aria-labelledby="why-heading">
+      <section className="section section--tight" aria-labelledby="focus-heading">
         <div className="container">
-          <div>
-            <h2 id="why-heading">Why train with me</h2>
-            <p style={{ maxWidth: "40rem", marginBottom: "2rem" }}>
-              I combine disciplined lesson planning with a calm, supportive
-              cockpit so you build habit patterns that hold up when things get
-              busy.
-            </p>
-            <div className="card-grid">
-              <article className="card">
-                <h3>Clear progression</h3>
-                <p>
-                  Every session has defined objectives and debrief points. You
-                  always know where you stand relative to checkride or
-                  proficiency standards.
-                </p>
-              </article>
-              <article className="card">
-                <h3>Decision-quality training</h3>
-                <p>
-                  Weather, systems, and emergencies are framed as structured
-                  problems so judgment improves alongside stick-and-rudder
-                  skill.
-                </p>
-              </article>
-              <article className="card">
-                <h3>Respect for your schedule</h3>
-                <p>
-                  Book online, receive reminders, and reschedule when life
-                  happens. Paid sessions are handled securely through Cal.com
-                  and Stripe.
-                </p>
-              </article>
-            </div>
-          </div>
-        </div>
-      </section>
-      <hr className="gold-rule" />
-      <section className="section section--tight" aria-labelledby="location-heading">
-        <div className="container content-measure">
-          <h2 id="location-heading">
-            Flight instruction near New Garden Flying Field (N57)
+          <h2 id="focus-heading" className="home-heading">
+            Training focus
           </h2>
-          <p>
-            Flogaus Aviation is based near New Garden Flying Field (N57) in
-            Toughkenamon, Pennsylvania, serving pilots in the nearby Kennett
-            Square area and surrounding communities.
-          </p>
-          <p>
-            Whether you are starting your private pilot journey, returning to
-            flying, or building proficiency, contact the instructor to confirm
-            the right training plan and meeting details for your goals.
-          </p>
-          <div className="hero__actions">
-            <Link to="/flight-instruction-n57" className="btn btn--primary">
-              View local training
-            </Link>
-            <Link to="/contact" className="btn btn--ghost">
-              Contact Flogaus Aviation
-            </Link>
+          <div className="card-grid">
+            {TRAINING_FOCUS.map(({ title, description, Icon }) => (
+              <article className="card card--icon" key={title}>
+                <span className="card__icon">
+                  <Icon />
+                </span>
+                <h3>{title}</h3>
+                <p>{description}</p>
+              </article>
+            ))}
           </div>
         </div>
       </section>
       <hr className="gold-rule" />
-      <section className="section" aria-labelledby="trust-heading">
+      <section className="section section--tight" aria-labelledby="steps-heading">
         <div className="container">
-          <h2 id="trust-heading">Credentials and aircraft</h2>
-          <div className="card-grid">
-            <article className="card">
-              <h3>Certifications</h3>
-              <p>
-                FAA Certified Flight Instructor (CFI), Commercial Pilot
-                Certificate, and Instrument Rating (IR).
-              </p>
-            </article>
-            <article className="card">
-              <h3>Aircraft &amp; locations</h3>
-              <p>
-                Discuss training in a Technically Advanced Aircraft (TAA) or
-                your specified make/model. The primary local area is New Garden
-                Flying Field (N57) and nearby airports.
-              </p>
-            </article>
-            <article className="card">
-              <h3>Safety culture</h3>
-              <p>
-                Standardized briefings, sterile cockpit discipline, and
-                explicit personal minimums, modeled on how you actually fly in
-                the system.
-              </p>
-            </article>
+          <h2 id="steps-heading" className="home-heading">
+            How it works
+          </h2>
+          <ol className="steps-strip">
+            {BOOKING_STEPS.map((label, index) => (
+              <li className="steps-strip__item" key={label}>
+                <span className="steps-strip__index">{index + 1}</span>
+                <span className="steps-strip__label">{label}</span>
+              </li>
+            ))}
+          </ol>
+          <div className="hero__actions">
+            <Link to="/booking" className="btn btn--primary">
+              Book an intro call
+            </Link>
           </div>
         </div>
       </section>
