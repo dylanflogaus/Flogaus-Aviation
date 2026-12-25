@@ -102,9 +102,18 @@ const TRAINING_FOCUS = [
 ] as const;
 
 const BOOKING_STEPS = [
-  "Book an intro call",
-  "Confirm goals & aircraft",
-  "Fly with clear debriefs",
+  {
+    label: "Book an intro call",
+    detail: "Share your goals, experience, and aircraft access.",
+  },
+  {
+    label: "Confirm goals & aircraft",
+    detail: "We confirm the training objective and the airplane you will fly.",
+  },
+  {
+    label: "Fly with clear debriefs",
+    detail: "Each flight ends with what went well and a clear next step.",
+  },
 ] as const;
 
 export function Home() {
@@ -136,10 +145,13 @@ export function Home() {
             How it works
           </h2>
           <ol className="steps-strip">
-            {BOOKING_STEPS.map((label, index) => (
+            {BOOKING_STEPS.map(({ label, detail }, index) => (
               <li className="steps-strip__item" key={label}>
                 <span className="steps-strip__index">{index + 1}</span>
-                <span className="steps-strip__label">{label}</span>
+                <span className="steps-strip__copy">
+                  <span className="steps-strip__label">{label}</span>
+                  <span className="steps-strip__detail">{detail}</span>
+                </span>
               </li>
             ))}
           </ol>
