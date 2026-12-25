@@ -727,6 +727,35 @@ p:last-child {
   display: block;
 }
 
+/* Booking page: compact framing so CalEmbed sits immediately above the fold.
+   Shared .page-header / .section--tight / .cal-embed-wrap spacing is too tall. */
+.booking-page-header {
+  padding-block: 1.15rem 0.7rem;
+}
+
+.booking-page-header .page-header__title {
+  margin-bottom: 0;
+}
+
+.booking-page.section--tight {
+  padding-block: 0.85rem 2.25rem;
+}
+
+.booking-prep-note {
+  margin: 0 0 0.75rem;
+  max-width: 46rem;
+  font-size: 0.9375rem;
+}
+
+.booking-page .cal-embed-wrap {
+  margin-top: 0;
+}
+
+.booking-secondary-note {
+  margin: 0.85rem 0 0;
+  font-size: 0.875rem;
+}
+
 /* Booking embed */
 .cal-embed-wrap {
   margin-top: 2rem;
